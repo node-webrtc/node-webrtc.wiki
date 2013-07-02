@@ -1,3 +1,7 @@
+## spec
+
+http://webrtc.org
+
 ## libs
 
 SIPCC library (singalling): https://wiki.mozilla.org/Media/WebRTC/SIPCC
