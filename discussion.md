@@ -4,6 +4,8 @@ SIPCC library (singalling): https://wiki.mozilla.org/Media/WebRTC/SIPCC
 
 libjingle: https://code.google.com/p/libjingle/
 
+webrtc: https://code.google.com/p/webrtc/
+
 ## previous work
 
 node-webrtc project: https://github.com/jpemartins/node-webrtc
