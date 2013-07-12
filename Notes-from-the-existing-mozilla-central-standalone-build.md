@@ -35,3 +35,20 @@ For reference here are what we seem to need in terms of compile flags:
 	-I../../../../dist/include/testing
 
 ````
+
+
+### Defines
+````
+	-DUSE_FAKE_MEDIA_STREAMS
+	-DGTEST_USE_OWN_TR1_TUPLE=1
+	-DNO_NSPR_10_SUPPORT
+	-DOS_POSIX=1
+	-DOS_MACOSX=1
+	-DNO_X11
+	-DDEBUG
+	-D_DEBUG
+	-DTRACING
+	-DMOZILLA_CLIENT
+````
+
+The GTEST probably isn't needed b/c we will not be using GTEST And some of the other stuff is obviously platform-specific.
