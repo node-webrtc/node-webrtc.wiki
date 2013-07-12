@@ -1,10 +1,37 @@
 Currently m-c builds a series of standalone programs that are used for testing
 of WebRTC. The relevant ones for us live in media/webrtc/signaling/test.
 
-For reference here are the build lines for one of them:
+For reference here are what we seem to need in terms of compile flags:
 
-### Compile
-
+### Include directories
 ````
-/opt/local/bin/ccache /opt/local/bin/clang++-mp-3.2 -o signaling_unittests.o -c  -fvisibility=hidden -DUSE_FAKE_MEDIA_STREAMS  -DGTEST_USE_OWN_TR1_TUPLE=1  -DNO_NSPR_10_SUPPORT -DOS_POSIX=1 -DOS_MACOSX=1  -I. -I/Users/ekr/dev/mozilla-inbound/media/webrtc/trunk/testing/gtest/include -I/Users/ekr/dev/mozilla-inbound/ipc/chromium/src -I/Users/ekr/dev/mozilla-inbound/media/mtransport -I/Users/ekr/dev/mozilla-inbound/media/mtransport/test -I/Users/ekr/dev/mozilla-inbound/media/webrtc/signaling/include -I/Users/ekr/dev/mozilla-inbound/media/webrtc/signaling/src/sipcc/core/sdp -I/Users/ekr/dev/mozilla-inbound/media/webrtc/signaling/src/sipcc/cpr/include -I/Users/ekr/dev/mozilla-inbound/media/webrtc/signaling/src/sipcc/core/includes -I/Users/ekr/dev/mozilla-inbound/media/webrtc/signaling/src/common/browser_logging -I/Users/ekr/dev/mozilla-inbound/media/webrtc/signaling/src/media -I/Users/ekr/dev/mozilla-inbound/media/webrtc/signaling/src/media-conduit -I/Users/ekr/dev/mozilla-inbound/media/webrtc/signaling/src/mediapipeline -I/Users/ekr/dev/mozilla-inbound/media/webrtc/signaling/src/sipcc/include -I/Users/ekr/dev/mozilla-inbound/media/webrtc/signaling/src/peerconnection -I/Users/ekr/dev/mozilla-inbound/media/webrtc/signaling/media-conduit -I/Users/ekr/dev/mozilla-inbound/media/webrtc/trunk/third_party/libjingle/source/ -I/Users/ekr/dev/mozilla-inbound/xpcom/base/  -I/Users/ekr/dev/mozilla-inbound/media/webrtc/trunk/webrtc  -I/Users/ekr/dev/mozilla-inbound/ipc/chromium/src -I/Users/ekr/dev/mozilla-inbound/ipc/glue -I../../../../ipc/ipdl/_ipdlheaders  -I/Users/ekr/dev/mozilla-inbound/media/webrtc/signaling/test -I. -I../../../../dist/include  -I/Users/ekr/dev/mozilla-inbound/obj-x86_64-apple-darwin10.8.0/dist/include/nspr -I/Users/ekr/dev/mozilla-inbound/obj-x86_64-apple-darwin10.8.0/dist/include/nss     -I../../../../dist/include/testing  -fPIC -Qunused-arguments  -Qunused-arguments -Wall -Wpointer-arith -Woverloaded-virtual -Werror=return-type -Wtype-limits -Wempty-body -Wsign-compare -Wno-invalid-offsetof -Wno-c++0x-extensions -Wno-extended-offsetof -Wno-unknown-warning-option -Wno-return-type-c-linkage -Wno-mismatched-tags -fno-exceptions -fno-strict-aliasing -fno-rtti -ffunction-sections -fdata-sections -fno-exceptions -std=gnu++0x -pthread -DNO_X11 -pipe  -DDEBUG -D_DEBUG -DTRACING -g -fno-omit-frame-pointer   -Qunused-arguments  -DMOZILLA_CLIENT -include ../../../../mozilla-config.h -MD -MP -MF .deps/signaling_unittests.o.pp  /Users/ekr/dev/mozilla-inbound/media/webrtc/signaling/test/signaling_unittests.cpp
+	-I.
+	-I${MOZDIR}/media/webrtc/trunk/testing/gtest/include
+	-I${MOZDIR}/ipc/chromium/src
+	-I${MOZDIR}/media/mtransport
+	-I${MOZDIR}/media/mtransport/test
+	-I${MOZDIR}/media/webrtc/signaling/include
+	-I${MOZDIR}/media/webrtc/signaling/src/sipcc/core/sdp
+	-I${MOZDIR}/media/webrtc/signaling/src/sipcc/cpr/include
+	-I${MOZDIR}/media/webrtc/signaling/src/sipcc/core/includes
+	-I${MOZDIR}/media/webrtc/signaling/src/common/browser_logging
+	-I${MOZDIR}/media/webrtc/signaling/src/media
+	-I${MOZDIR}/media/webrtc/signaling/src/media-conduit
+	-I${MOZDIR}/media/webrtc/signaling/src/mediapipeline
+	-I${MOZDIR}/media/webrtc/signaling/src/sipcc/include
+	-I${MOZDIR}/media/webrtc/signaling/src/peerconnection
+	-I${MOZDIR}/media/webrtc/signaling/media-conduit
+	-I${MOZDIR}/media/webrtc/trunk/third_party/libjingle/source/
+	-I${MOZDIR}/xpcom/base/
+	-I${MOZDIR}/media/webrtc/trunk/webrtc
+	-I${MOZDIR}/ipc/chromium/src
+	-I${MOZDIR}/ipc/glue
+	-I../../../../ipc/ipdl/_ipdlheaders
+	-I${MOZDIR}/media/webrtc/signaling/test
+	-I.
+	-I../../../../dist/include
+	-I${MOZDIR}/obj-x86_64-apple-darwin10.8.0/dist/include/nspr
+	-I${MOZDIR}/obj-x86_64-apple-darwin10.8.0/dist/include/nss
+	-I../../../../dist/include/testing
+
 ````
