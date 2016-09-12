@@ -51,7 +51,7 @@ npm run copy-webrtc-headers
 6) If you open your `lib` and `include` folders inside `build-webrtc`, you should see something like this:
 ![build-webrtc lib and include files](https://jlison.github.io/images/shots/2016-09-12/build-webrtc-lib-includes-h9z2.png)
 
-7) Proceed to clone [Node-webrtc](https://github.com/js-platform/node-webrtc) into a differenrt directory:
+7) Proceed to clone [Node-webrtc](https://github.com/js-platform/node-webrtc) into a different directory:
 ```
 cd $HOME
 git clone https://github.com/js-platform/node-webrtc.git
