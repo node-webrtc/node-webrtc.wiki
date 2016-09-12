@@ -63,6 +63,16 @@ cd node-webrtc/
 
 … inside `node-webrtc`
 
+![node-webrtc third-party-folder](https://jlison.github.io/images/shots/2016-09-12/node-webrtc-third-party-files-w6c8.png)
+
+9) Run `npm install --build-from-source`. You should see a new wrtc.node binary in:
+> node-webrtc/build/Release
+![node-webrtc Build Release wrtc.node file](https://jlison.github.io/images/shots/2016-09-12/node-webrtc-build-release-files-j2f5.png)
+
+Now you have a new updated `wrtc.node` binary file, freshly built from source, that is ready to be used in your NodeJs WebRTC related project.
+
+
+
 
 ## OSX
 
