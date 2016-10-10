@@ -26,8 +26,8 @@ vi jakelib/environment.js
 For example, if you are trying to solve a [symbol XOpenDisplay lookup error](https://github.com/js-platform/node-webrtc/issues/281) you may want to follow [manuguerra](https://github.com/manuguerra)’s advice and add:
 
 ```
-include_pulse_audio=0
-include_internal_video_render=0
+'include_pulse_audio=0',
+'include_internal_video_render=0'
 ```
 … into your `environment.js` file.
 
