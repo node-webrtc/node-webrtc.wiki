@@ -35,6 +35,7 @@ For example, if you are trying to solve a [symbol XOpenDisplay lookup error](htt
 
 3) Build WebRTC by running:
 ```
+npm install
 npm run build-webrtc
 ```
 *Note: this command will probably take a loooong time to finish.*
