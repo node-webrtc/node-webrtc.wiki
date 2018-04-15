@@ -92,7 +92,7 @@ Want to check that things work (e.g., the binaries) before burning an NPM versio
 mkdir -p /tmp/foo
 cd /tmp/foo
 npm install wrtc@js-platform/node-webrtc#develop
-node -e "new (require('wrtc').RTCPeerConnection)()"
+node -e "new (require('wrtc').RTCPeerConnection)().close()"
 ```
 
 6\. Publish a GitHub Release
