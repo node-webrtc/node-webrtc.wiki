@@ -83,6 +83,18 @@ git checkout $VERSION
 npm publish
 ```
 
+Paranoid?
+---------
+
+Want to check that things work (e.g., the binaries) before burning an NPM version?
+
+```sh
+mkdir -p /tmp/foo
+cd /tmp/foo
+npm install wrtc@js-platform/node-webrtc#develop
+node -e "new (require('wrtc').RTCPeerConnection)()"
+```
+
 6\. Publish a GitHub Release
 ============================
 
