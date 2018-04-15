@@ -94,4 +94,9 @@ Refer to [existing GitHub releases](https://github.com/js-platform/node-webrtc/r
 4. Create or set a tag named "v$VERSION" on the commit you published in Step 5.
 5. Click "Publish release".
 
+7\. Bump to the Next Development Version
+========================================
+
+Update package.json's version again by incrementing the patch-level version and suffixing "-dev". "-dev" stands for "development".
+
 That's it! 🎉
