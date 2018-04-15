@@ -1,8 +1,5 @@
-How to Release node-webrtc
-==========================
-
 1\. Update package.json
------------------------
+=======================
 
 Update the [package.json](https://github.com/js-platform/node-webrtc/blob/develop/package.json) version to match the version you intend to release. Usually, after a release, the version number should be incremented and suffixed with "-dev", so releasing simply requires removing the "-dev" suffix; however, since node-webrtc follows [SemVer](https://semver.org), you should
 
@@ -12,7 +9,8 @@ Update the [package.json](https://github.com/js-platform/node-webrtc/blob/develo
 
 Use this information to ensure the version number is correct.
 
-### Breaking Changes
+Breaking Changes
+----------------
 
 For node-webrtc, "breaking changes" aren't just API changes. Since we ship a native addon, we need to consider
 
@@ -21,7 +19,7 @@ For node-webrtc, "breaking changes" aren't just API changes. Since we ship a nat
 * Dropping support for pre-compiled binaries for older Node releases (for example, [due to an EOL](https://github.com/nodejs/Release))
 
 2\. Update CHANGELOG.md
------------------------
+=======================
 
 Update [CHANGELOG.md](https://github.com/js-platform/node-webrtc/blob/develop/CHANGELOG.md) to list all new features, bug fixes, and breaking changes included in the release. Reference GitHub issues or pull requests with their issue numbers where appropriate. If any of the "New Features", "Bug Fixes", or "Breaking Changes" subsections are empty, omit them. Refer to existing CHANGELOG.md entries and the following template for guidance.
 
@@ -47,7 +45,7 @@ Breaking Changes
 ```
 
 3\. Commit with "[publish binary]" in the Title
------------------------------------------------
+===============================================
 
 You should execute Steps 1—2 on a branch, open up a PR, and solicit feedback on the CHANGELOG.md. Once merged, push a commit with the title
 
@@ -69,12 +67,12 @@ https://node-webrtc.s3.amazonaws.com/wrtc/v$VERSION/Release/node-$NODE_ABI-$PLAT
 ```
 
 4\. Monitor the Build
----------------------
+=====================
 
 Binaries are only published on successful builds, and, since our integration tests are sometimes flaky, you may need to restart builds in order to publish the binaries. It is safe to do this, since [node-pre-gyp](https://github.com/mapbox/node-pre-gyp), the tool we use to publish S3, will refuse to overwrite binaries if they exist. In other words, builds are idempotent and safe to restart.
 
 5\. Publish to NPM
-------------------
+==================
 
 Once the binaries are published, you can publish to NPM. Be careful if you do this on your own machine (you may have sensitive files that aren't excluded by `.npmignore`). I recommend doing this from a clean checkout in a new directory.
 
@@ -86,7 +84,7 @@ npm publish
 ```
 
 6\. Publish a GitHub Release
-----------------------------
+============================
 
 Refer to [existing GitHub releases](https://github.com/js-platform/node-webrtc/releases). Basically,
 
