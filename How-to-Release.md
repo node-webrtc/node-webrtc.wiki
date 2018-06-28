@@ -24,8 +24,8 @@ For node-webrtc, "breaking changes" aren't just API changes. Since we ship a nat
 Update [CHANGELOG.md](https://github.com/js-platform/node-webrtc/blob/develop/CHANGELOG.md) to list all new features, bug fixes, and breaking changes included in the release. Reference GitHub issues or pull requests with their issue numbers where appropriate. If any of the "New Features", "Bug Fixes", or "Breaking Changes" subsections are empty, omit them. Refer to existing CHANGELOG.md entries and the following template for guidance.
 
 ```md
-v$VERSION
-=========
+$VERSION
+========
 
 New Features
 ------------
