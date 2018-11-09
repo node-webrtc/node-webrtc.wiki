@@ -1,5 +1,13 @@
+When to Update WebRTC
+=====================
+
+It's probably a good idea to update WebRTC whenever a new Chrome stable release is made.
+
+How to Update WebRTC
+====================
+
 1\. Update `WEBRTC_REVISION`
-============================
+----------------------------
 
 In [CMakeLists.txt](https://github.com/js-platform/node-webrtc/blob/develop/CMakeLists.txt), update `WEBRTC_REVISION` to the WebRTC release you'd like to update to. For example, to update to [WebRTC M70](https://chromium.googlesource.com/external/webrtc/+/branch-heads/70), set `WEBRTC_REVISION` as follows:
 
@@ -8,7 +16,7 @@ set(WEBRTC_REVISION branch-heads/70)
 ```
 
 2\. Rebuild node-webrtc
-=======================
+-----------------------
 
 Rebuild node-webrtc, and see what breaks. This can be done with
 
@@ -19,7 +27,7 @@ Rebuild node-webrtc, and see what breaks. This can be done with
 You may get compiler warnings or errors that need to be addressed. You may also get runtime errors that need to be addressed.
 
 3\. Update THIRD_PARTY_LICENSES.md
-==================================
+----------------------------------
 
 Since we ship precompiled binaries, we need to include licenses for the code we ship. Licenses are included THIRD_PARTY_LICENSES.md, which is generated (manually) from the WebRTC project. It would be great if this were part of the node-webrtc build process, but it's not.
 
@@ -37,6 +45,6 @@ Then, copy the relevant sections from `$OUT/LICENSE.md` into THIRD_PARTY_LICENSE
 \* Todo: Check the actual command for Linux/macOS, and include the command for Windows.
 
 4\. Open a PR
-=============
+-------------
 
 Open a PR with your changes. If the new version of WebRTC requires, for example, a new version of Microsoft Visual Studio or other build tools, keep in mind that it may require a major version bump for node-webrtc.
