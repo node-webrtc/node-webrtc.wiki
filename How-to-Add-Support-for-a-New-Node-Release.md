@@ -10,7 +10,7 @@ Travis CI, CircleCI, and AppVeyor should all be updated to build against the new
 
 * [.travis.yml](https://github.com/js-platform/node-webrtc/blob/develop/.travis.yml),
 * [.circleci/config.yml](https://github.com/js-platform/node-webrtc/blob/develop/.circleci/config.yml), and 
-* [appveyor.yml](https://github.com/js-platform/node-webrtc/blob/develop/appveyor.yml)
+* [appveyor.yml](https://github.com/js-platform/node-webrtc/blob/develop/appveyor.yml).
 
 2\. Build and Fix Any Problems
 ==============================
