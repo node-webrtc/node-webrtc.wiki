@@ -6,13 +6,13 @@ What is "Support"
 * node-webrtc builds against the particular release, and
 * node-webrtc ships binaries for the particular release.
 
-When to Remove Support for Node Releases
-========================================
+When to Remove Support for a Node Release
+=========================================
 
 We should remove support for a Node release when it enters End-of-life (EOL).
 
-How to Remove Support for Node Releases
-=======================================
+How to Remove Support for a Node Release
+========================================
 
 1\. Update CI
 -------------
