@@ -1,5 +1,5 @@
-How to Release
-==============
+How to Release node-webrtc
+==========================
 
 1\. Update package.json
 -----------------------
