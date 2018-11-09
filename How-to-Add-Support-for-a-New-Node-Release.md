@@ -22,7 +22,7 @@ Self-explanatory&hellip;
 
 See the NPM documentation on [`engines`](https://docs.npmjs.com/files/package.json#engines). It should list supported Node releases.
 
-4\. Update `CHANGELOG.md` and Release
-=====================================
+4\. Update CHANGELOG.md and Release
+===================================
 
 Support for a new Node release is a new feature; therefore, list it in `CHANGELOG.md` and release. Follow the instructions in [How to Release](https://github.com/js-platform/node-webrtc/wiki/How-to-Release).
