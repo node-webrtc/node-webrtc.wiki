@@ -1,10 +1,21 @@
-By "support", we mean
+What is "Support"
+=================
 
-1. node-webrtc builds against a particular Node release, and
-2. We ship binaries for a particular Node release.
+"Support" for a particular Node release means
+
+* node-webrtc builds against the particular release, and
+* node-webrtc ships binaries for the particular release.
+
+When to Add Support for a Node Release
+======================================
+
+We should add support for a Node release when created and our CI systems support it.
+
+How to Add Support for a Node Release
+=====================================
 
 1\. Update CI
-=============
+-------------
 
 Travis CI, CircleCI, and AppVeyor should all be updated to build against the new Node release. The files in question are
 
@@ -13,16 +24,16 @@ Travis CI, CircleCI, and AppVeyor should all be updated to build against the new
 * [appveyor.yml](https://github.com/js-platform/node-webrtc/blob/develop/appveyor.yml).
 
 2\. Build and Fix Any Problems
-==============================
+------------------------------
 
 Self-explanatory&hellip;
 
 3\. Update `engines` in package.json
-====================================
+------------------------------------
 
 See the NPM documentation on [`engines`](https://docs.npmjs.com/files/package.json#engines). It should list supported Node releases.
 
 4\. Update CHANGELOG.md and Release
-===================================
+-----------------------------------
 
-Support for a new Node release is a new feature; therefore, list it in CHANGELOG.md and release. Follow the instructions in [How to Release](https://github.com/js-platform/node-webrtc/wiki/How-to-Release).
+Support for a new Node release is a new feature; therefore, list it in CHANGELOG.md and release a new *minor* version.
