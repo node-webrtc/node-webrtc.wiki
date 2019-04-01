@@ -1,6 +1,6 @@
 _Work-in-progress!_
 
-# Directory Structure
+# Bindings
 
 _**Note:** the following sections refer to filenames and directories that may be slightly out-of-date with respect to what's currently checked-in to the repo. Nevertheless, they are still illustrative of the project's directory structure. If you see a mistake, please fix it! :-)_
 
