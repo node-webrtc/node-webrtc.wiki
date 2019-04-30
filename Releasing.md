@@ -76,6 +76,18 @@ Binaries are only published on successful builds, and, since our integration tes
 5\. Publish to NPM
 ------------------
 
+Publishing to NPM changed as of v0.4.0. Refer to the appropriate section depending on which version you intend to release.
+
+### Post-v0.4.0
+
+Just run the following:
+
+```
+./scripts/publish-to-npm.js
+```
+
+### Pre-v0.4.0
+
 Once the binaries are published, you can publish to NPM. Be careful if you do this on your own machine (you may have sensitive files that aren't excluded by `.npmignore`). I recommend doing this from a clean checkout in a new directory.
 
 ```sh
