@@ -1,7 +1,7 @@
 When to Update WebRTC
 =====================
 
-It's probably a good idea to update WebRTC whenever a new Chrome stable release is made.
+It's probably a good idea to update WebRTC whenever a new Chrome stable release is made. We follow the Chrome "milestones" (e.g., M79, M80, etc.). Previously, WebRTC had branch names exactly matching these milestones. These days, you need to look up the particular WebRTC branch used in a given milestone. The exact process is described in this [webrtc-discuss PSA](https://groups.google.com/forum/#!msg/discuss-webrtc/JR7fsoEuqw0/egT626FSAgAJ).
 
 How to Update WebRTC
 ====================
@@ -9,11 +9,13 @@ How to Update WebRTC
 1\. Update `WEBRTC_REVISION`
 ----------------------------
 
-In [CMakeLists.txt](https://github.com/js-platform/node-webrtc/blob/develop/CMakeLists.txt), update `WEBRTC_REVISION` to the WebRTC release you'd like to update to. For example, to update to [WebRTC M70](https://chromium.googlesource.com/external/webrtc/+/branch-heads/70), set `WEBRTC_REVISION` as follows:
+In [CMakeLists.txt](https://github.com/js-platform/node-webrtc/blob/develop/CMakeLists.txt), update `WEBRTC_REVISION` to the WebRTC release you'd like to update to. For example, to update to [WebRTC M80](https://chromium.googlesource.com/external/webrtc/+/branch-heads/4044), set `WEBRTC_REVISION` as follows:
 
 ```cmake
-set(WEBRTC_REVISION branch-heads/70)
+set(WEBRTC_REVISION branch-heads/4044)
 ```
+
+Again, you'll need to use the instructions in the webrtc-discuss PSA linked above to go from milestone to branch name.
 
 2\. Rebuild node-webrtc
 -----------------------
