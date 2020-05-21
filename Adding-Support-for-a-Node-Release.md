@@ -6,6 +6,8 @@ What is "Support"
 * node-webrtc builds against the particular release, and
 * node-webrtc ships binaries for the particular release.
 
+In the past, we had to build distinct binaries for nearly every Node version we planned to support. With the advent of [N-API](https://nodejs.org/api/n-api.html), we can thankfully ship 1 binary targeting many different Node versions. Nevertheless, occasionally there have been bugs in the N-API implementation from Node version to Node version; and so this necessitates testing.
+
 When to Add Support for a Node Release
 ======================================
 
